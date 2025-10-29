@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Layout</string>
+
+    <string name="video_saved">Video saved</string>
+    <string name="create_another">Create another</string>
+    <string name="share_to">Share to</string>
+    <string name="reels">Reels</string>
+    <string name="facebook">Facebook</string>
+    <string name="story">Story</string>
+    <string name="whats_app">Whatsapp</string>
+    <string name="tiktok">Tiktok</string>
+
+</resources>
